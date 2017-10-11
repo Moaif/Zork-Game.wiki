@@ -35,6 +35,6 @@ In order to finish the game, you have only 1 path to follow, all other paths lea
 
 **3º** You have some paths to follow now, but the only one which leads you to the correct end is, after listening the ghost request, you shall go into the central nave, where looking around, you will see an altar with a book standing over it. That book will contain the knowledge to make an exorcism, you should follow those instructions.
 
-**4º** Once the exorcism is made, a powerless ghost will spawn from your friend's body, and it will atack you, in order to defeat this monster, you should have taken before at least one weapon of those which are distributed over the map: Dagger, Holy Sword, Iron Stake. Depending on what weapon, actual live and moves you make, you will be able to defeat it or no.
+**4º** Once the exorcism is made, a powerless ghost will spawn from your friend's body, and it will atack you, in order to defeat this monster, you should have taken before at least one weapon of those which are distributed over the map. Depending on what weapon, actual live and moves you make, you will be able to defeat it or no.
 
 **5º** If you defeaf the ghost, you leave the church with your friend, otherwhise, you lose.
