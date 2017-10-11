@@ -13,7 +13,7 @@ This game is based on the game named Zork, which means, its a game played by wri
 
 ## Map
 
-![Map](Zork-Game/Map.png)
+![Map](https://github.com/Moaif/Zork-Game/blob/master/Map.png)
 
 ## How to play
 
