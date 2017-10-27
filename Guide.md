@@ -30,7 +30,7 @@ or
 * Go south
 * Open door with cross
 * Go south
-* Take bible from shelf [*3](#def) 
+* Take bible from shelf [*3](#def)  
 (Find mordecai)
 * Stun mordecai with (any blunt weapon)
 * Attach mordecai with rope
