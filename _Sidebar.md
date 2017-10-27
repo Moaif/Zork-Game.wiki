@@ -1,1 +1,7 @@
 [Zork-Game Wiki](#zork-game-wiki)
+[Description](#description)
+[Map](#map)
+[How to play](#hot-to-play)
+[All actions](#all-actions)
+[How to finish the game](#how-to-finish-the-game)
+[Guide](#guide)
