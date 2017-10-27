@@ -1,1 +1,1 @@
-[Zork-Game Wiki](#Header1)
+[Zork-Game Wiki](#Zork-Game)
