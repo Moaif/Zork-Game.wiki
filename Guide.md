@@ -36,7 +36,7 @@ or
 * Attach mordecai with rope
 * Pour holy_water over mordecai with (where you have the holy_water) [*3](#def)
 * Pray chapter7 from bible [*3](#def)
-* Touch mordecai with cross
+* Touch mordecai with cross  
 [Boss fight](#boss)
 
 <a name="def"></a>*3: If you do some of this action while mordecai is in the room, if he is not stuned or tied-up, he will stab you, and you lose the game.
