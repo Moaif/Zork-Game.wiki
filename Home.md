@@ -5,7 +5,7 @@ Author: Adrián Leroy Calle
 
 Click [here](https://github.com/Moaif/Zork-Game/releases) to found latest releases.
 
-License: MIT License
+License: [MIT License](https://github.com/Moaif/Zork-Game/blob/master/LICENSE)
 
 ## Description
 
@@ -28,7 +28,7 @@ In this zork, you are able to do multiple actions, but all of them are restriste
 
 ## All actions
 
-To see all actions in the game click [here]()
+To see all actions in the game click [here](https://github.com/Moaif/Zork-Game/wiki/Actions)
 
 
 ## How to finish the game
