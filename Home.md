@@ -47,4 +47,4 @@ In order to finish the game, you have only 3 paths to follow, depending which on
 
 ## Guide
 
-Click [here]() to see the guide.
+Click [here](https://github.com/Moaif/Zork-Game/wiki/Guide) to see the guide.
